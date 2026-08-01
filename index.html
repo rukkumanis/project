@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rukku Hotel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning fs-2" href="#">🍽 Rukku Hotel</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a href="cart.html" class="btn btn-warning">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Cart
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold">
+                    Fresh & Delicious Food
+                </h1>
+                <p class="lead">
+                    Healthy, Tasty & Fast Delivery
+                </p>
+                <a href="menu.html" class="btn btn-danger btn-lg">
+                    Order Now
+                </a>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="images/hero.jpg" class="img-fluid" alt="Food">
+            </div>
+        </div>
+    </section>
+    <section class="container py-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card text-center shadow border-0 p-4">
+                    <i class="fa-solid fa-burger fa-3x text-danger"></i>
+                    <h3 class="mt-3">
+                        50% OFF
+                    </h3>
+                    <p>First Order Offer</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center shadow border-0 p-4">
+                    <i class="fa-solid fa-truck-fast fa-3x text-success"></i>
+                    <h3 class="mt-3">
+                        Free Delivery
+                    </h3>
+                    <p>Above ₹299</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center shadow border-0 p-4">
+                    <i class="fa-solid fa-gift fa-3x text-warning"></i>
+                    <h3 class="mt-3">
+                        Special Combo
+                    </h3>
+                    <p>Buy 2 Get 1 Free</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="container py-5">
+        <h2 class="text-center fw-bold mb-5">
+            Popular Foods
+        </h2>
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="card shadow">
+                    <img src="images/idli.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h4>Idli</h4>
+                        <h5 class="text-danger">
+                            ₹40
+                        </h5>
+                        <a href="menu.html" class="btn btn-danger w-100">
+                            Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card shadow">
+                    <img src="images/dosa.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h4>Dosa</h4>
+                        <h5 class="text-danger">
+                            ₹70
+                        </h5>
+                        <a href="menu.html" class="btn btn-danger w-100">
+                            Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card shadow">
+                    <img src="images/briyani.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h4>Chicken Briyani</h4>
+                        <h5 class="text-danger">
+                            ₹220
+                        </h5>
+                        <a href="menu.html" class="btn btn-danger w-100">
+                            Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-white text-center p-4">
+        <h4>Rukku Hotel</h4>
+        <p>Fresh Food | Fast Delivery | Online Order</p>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
