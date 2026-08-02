@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+:root{
+    --primary:#d4af37;
+    --dark:#111;
+    --white:#fff;
+    --light:#f8f8f8;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:var(--light);
+}
+a{
+    text-decoration:none;
+}
+img{
+    width:100%;
+}
+.navbar{
+    background:var(--dark);
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo{
+    color:var(--primary);
+    font-size:25px;
+    font-weight:700;
+}
+.nav-menu{
+    display:flex;
+    gap:25px;
+}
+.nav-menu a{
+    color:white;
+}
+.order-btn,
+.btn{
+    background:var(--primary);
+    color:black;
+    padding:10px 20px;
+    border-radius:20px;
+}
+.hero{
+    height:90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("../images/food.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    padding:8%;
+}
+.hero h1{
+    color:white;
+    font-size:50px;
+}
+.hero span{
+    color:var(--primary);
+}
+.hero p{
+    color:white;
+    margin:20px 0;
+}
+section{
+    padding:60px 8%;
+}
+.title{
+    text-align:center;
+    margin-bottom:30px;
+}
+.title h2{
+    font-size:35px;
+}
+.title span{
+    color:var(--primary);
+}
+.about{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+.about img{
+    border-radius:15px;
+}
+.menu-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    border-radius:15px;
+    padding:15px;
+}
+.card img{
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.card h3{
+    margin:10px 0;
+}
+.price{
+    color:var(--primary);
+    font-weight:bold;
+}
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+.gallery img{
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ddd;
+}
+textarea{
+    height:120px;
+}
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+@media(max-width:768px){
+.nav-menu{
+    display:none;
+}
+.hero h1{
+    font-size:35px;
+}
+.about{
+    flex-direction:column;
+}
+}
